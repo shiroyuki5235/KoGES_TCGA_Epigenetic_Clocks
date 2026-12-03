@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "KoGES–TCGA Epigenetic Clocks"
+message: "Please cite the version of this software used in your analysis and its Zenodo DOI when available."
+type: software
+authors:
+  - family-names: "Roh"
+    given-names: "Sanghyun"
+    affiliation: "Department of Medical Science, Soonchunhyang University, Republic of Korea"
+repository-code: "https://github.com/shiroyuki5235/KoGES_TCGA_Epigenetic_Clocks"
+license: "MIT"
