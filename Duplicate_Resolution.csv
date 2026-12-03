@@ -1,0 +1,2 @@
+Cancer,ID,Tissue,Selected_Column_Index,Reason
+BLCA,TCGA_BL_A13J,Tumor,0,Exclude ambiguous nonidentical tumor columns 361 and 407; source aliquot provenance unresolved; retain independently identified normal tissue
