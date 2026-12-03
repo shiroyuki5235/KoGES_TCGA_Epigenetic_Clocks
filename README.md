@@ -35,6 +35,6 @@ Figure scripts generate vector PDF and 1200 dpi TIFF. Analysis outputs and inter
 
 ## Citation and license
 
-[CITATION.cff](CITATION.cff) identifies the software author and [.zenodo.json](.zenodo.json) provides matching Zenodo metadata. Use the version DOI assigned to the final GitHub release when citing that release.
+[CITATION.cff](CITATION.cff) identifies the software author and [.zenodo.json](.zenodo.json) provides matching Zenodo metadata. Cite the software release [v1.0.1](https://github.com/shiroyuki5235/KoGES_TCGA_Epigenetic_Clocks/releases/tag/v1.0.1) using its version DOI [10.5281/zenodo.24787195](https://doi.org/10.5281/zenodo.24787195).
 
 The [MIT License](LICENSE) covers original code and documentation contributed by the repository author. Upstream code and data retain their original rights and terms. See [DATA_SOURCES.md](DATA_SOURCES.md) for attribution.

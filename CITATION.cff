@@ -3,6 +3,7 @@ title: "KoGES–TCGA Epigenetic Clocks"
 message: "Please cite the version of this software used in your analysis and its Zenodo DOI when available."
 type: software
 version: "1.0.1"
+doi: "10.5281/zenodo.24787195"
 authors:
   - family-names: "Roh"
     given-names: "Sanghyun"
