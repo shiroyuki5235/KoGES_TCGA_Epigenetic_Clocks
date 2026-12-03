@@ -29,4 +29,4 @@ Figure scripts export vector PDF and 1200 dpi TIFF. **Duplicate_Resolution.csv**
 
 ## Citation
 
-Cite the version-specific Zenodo DOI for the release used in the manuscript.
+The R analysis code for version `v1.0.0` is archived on Zenodo at [10.5281/zenodo.24786407](https://doi.org/10.5281/zenodo.24786407).
